@@ -1,8 +1,8 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-let version = "1.2.0"
-let checksum = "b8dd44422464ac6e95804ff30a7dd2791722c90a0943e72476a1b8735cbb3779"
+let version = "1.3.0"
+let checksum = "6779b4f779e96e7b460771eefb8cb2708e7c5b7b695113519086e46e1c6ea31a"
 
 let package = Package(
     name: "FingprintAgent",
@@ -11,7 +11,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FingprintAgent",
-            url: "https://cdn.fingprint.com/ios/1.2.0/FingprintAgent-1.2.0-b8dd44422464ac6e95804ff30a7dd2791722c90a0943e72476a1b8735cbb3779.xcframework.zip",
+            url: "https://cdn.fingprint.com/ios/1.3.0/FingprintAgent-1.3.0-6779b4f779e96e7b460771eefb8cb2708e7c5b7b695113519086e46e1c6ea31a.xcframework.zip",
             checksum: checksum
         )
     ]
